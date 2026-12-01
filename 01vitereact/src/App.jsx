@@ -1,11 +1,10 @@
+import Study from "./Study"
 
 
 function App() {
   
   return (
-    <>
-     <h1>Vite React</h1>
-    </>
+    <Study/>
   )
 }
 
